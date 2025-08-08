@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Latihan 3</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <h1>Selamat Datang</h1>
+    <p><i>Arifa Maulana Yusuf</i></p>
+  </header>
+
+  <main>
+    <section class="section-box">
+      <h2>Input Nama :</h2>
+      <input type="text" id="namaInput" placeholder="Masukkan Nama Anda....." />
+      <div class="button-group">
+        <button onclick="tampilkanData()">Klik Disini!</button>
+        <button onclick="resetData()">Hapus</button>
+      </div>
+      <div id="keluar"></div>
+    </section>
+
+    <section class="section-box">
+      <h2>Daftar Tugas :</h2>
+      <input type="text" id="taskInput" placeholder="Tambahkan Tugas Baru....." />
+      <div class="button-group">
+        <button onclick="tambahTugas()">Tambah</button>
+        <button onclick="hapusSemuaTugas()">Hapus</button>
+      </div>
+      <ul id="taskList"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; Yusuf - RPL 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
